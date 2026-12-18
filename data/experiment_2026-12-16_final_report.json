@@ -1,0 +1,1430 @@
+{
+ "range": [
+  "2026-12-10",
+  "2026-12-16"
+ ],
+ "arms": {
+  "ALL": {
+   "A flat 4x100k": {
+    "battles": 22,
+    "pending": 0,
+    "refunds": 1,
+    "staked": 8800000,
+    "pnl": 863228,
+    "roi_pct": 9.8,
+    "hit_pct": 48,
+    "sd": 122532,
+    "max_dd": -220304
+   },
+   "B rule 1x100k": {
+    "battles": 13,
+    "pending": 0,
+    "refunds": 1,
+    "staked": 1300000,
+    "pnl": 23000,
+    "roi_pct": 1.8,
+    "hit_pct": 33,
+    "sd": 139588,
+    "max_dd": -316999
+   },
+   "A on B's battles": {
+    "battles": 13,
+    "pending": 0,
+    "refunds": 1,
+    "staked": 5200000,
+    "pnl": 350351,
+    "roi_pct": 6.7,
+    "hit_pct": 42,
+    "sd": 127107,
+    "max_dd": -201126
+   }
+  },
+  "POLYMARKET/BTC": {
+   "A flat 4x100k": {
+    "battles": 7,
+    "pending": 0,
+    "refunds": 0,
+    "staked": 2800000,
+    "pnl": 482952,
+    "roi_pct": 17.2,
+    "hit_pct": 57,
+    "sd": 118922,
+    "max_dd": -89968
+   },
+   "B rule 1x100k": {
+    "battles": 0,
+    "pending": 0,
+    "refunds": 0,
+    "staked": 0,
+    "pnl": 0,
+    "roi_pct": null,
+    "hit_pct": null,
+    "sd": null,
+    "max_dd": 0
+   },
+   "A on B's battles": {
+    "battles": 0,
+    "pending": 0,
+    "refunds": 0,
+    "staked": 0,
+    "pnl": 0,
+    "roi_pct": null,
+    "hit_pct": null,
+    "sd": null,
+    "max_dd": 0
+   }
+  },
+  "SHIP/SOL": {
+   "A flat 4x100k": {
+    "battles": 8,
+    "pending": 0,
+    "refunds": 1,
+    "staked": 3200000,
+    "pnl": -7834,
+    "roi_pct": -0.2,
+    "hit_pct": 29,
+    "sd": 116317,
+    "max_dd": -391998
+   },
+   "B rule 1x100k": {
+    "battles": 7,
+    "pending": 0,
+    "refunds": 1,
+    "staked": 700000,
+    "pnl": 343000,
+    "roi_pct": 49.0,
+    "hit_pct": 50,
+    "sd": 148390,
+    "max_dd": -100000
+   },
+   "A on B's battles": {
+    "battles": 7,
+    "pending": 0,
+    "refunds": 1,
+    "staked": 2800000,
+    "pnl": 54478,
+    "roi_pct": 1.9,
+    "hit_pct": 33,
+    "sd": 121854,
+    "max_dd": -329686
+   }
+  },
+  "SOL/USDC": {
+   "A flat 4x100k": {
+    "battles": 7,
+    "pending": 0,
+    "refunds": 0,
+    "staked": 2800000,
+    "pnl": 388110,
+    "roi_pct": 13.9,
+    "hit_pct": 57,
+    "sd": 120770,
+    "max_dd": -120000
+   },
+   "B rule 1x100k": {
+    "battles": 6,
+    "pending": 0,
+    "refunds": 0,
+    "staked": 600000,
+    "pnl": -320000,
+    "roi_pct": -53.3,
+    "hit_pct": 17,
+    "sd": 104350,
+    "max_dd": -500000
+   },
+   "A on B's battles": {
+    "battles": 6,
+    "pending": 0,
+    "refunds": 0,
+    "staked": 2400000,
+    "pnl": 295873,
+    "roi_pct": 12.3,
+    "hit_pct": 50,
+    "sd": 129434,
+    "max_dd": -120000
+   }
+  }
+ },
+ "per_battle": [
+  {
+   "round_id": "cd7e20ac-b45c-4ea3-bf26-049cd7355819",
+   "date": "2026-12-10",
+   "slot_at": "2026-12-10T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 357255.206847,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 357255.206847,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -42744.793153000006
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "23cb5adc-732f-426b-aee9-6022ba178455",
+   "date": "2026-12-10",
+   "slot_at": "2026-12-10T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 600565.6,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 600565.6,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 200565.59999999998
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "708ef8dc-0a2d-4472-b074-fb270c2b2677",
+   "date": "2026-12-10",
+   "slot_at": "2026-12-10T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 280000.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 280000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -120000.0
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 280000.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "armB": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 280000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 180000.0
+   }
+  },
+  {
+   "round_id": "bca0775f-966f-4d20-9ae6-1a82ce8d2898",
+   "date": "2026-12-11",
+   "slot_at": "2026-12-11T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 604600.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 604600.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 204600.0
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "e12daf61-67e2-4c67-bce8-9b3de55d84e8",
+   "date": "2026-12-11",
+   "slot_at": "2026-12-11T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 359998.729524,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 359998.729524,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -40001.270475999976
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 359998.729524,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 359998.729524,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 259998.72952400002
+   }
+  },
+  {
+   "round_id": "b15f5440-69ca-4660-95b2-7d755e5c1b3f",
+   "date": "2026-12-11",
+   "slot_at": "2026-12-11T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 700000.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 700000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 300000.0
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "armB": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "eae8c577-6485-4bb0-aaa6-f6ab308e67a6",
+   "date": "2026-12-12",
+   "slot_at": "2026-12-12T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 520200.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 520200.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 120200.0
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "90064f3c-4f4f-4551-994f-f40dfa2f7aeb",
+   "date": "2026-12-12",
+   "slot_at": "2026-12-12T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 327314.311676,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 327314.311676,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -72685.68832399999
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "1afa8d38-f595-433d-9658-a909bea524b8",
+   "date": "2026-12-12",
+   "slot_at": "2026-12-12T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 500000.0,
+    "settled": true,
+    "outcome": "TIE_SPLIT",
+    "winner": null,
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 250000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 250000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 100000.0
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "TIE_SPLIT",
+    "winner": null,
+    "per_wallet": {
+     "armB": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "a5a0ce74-9c53-42cb-b32f-1cb4a318c2f5",
+   "date": "2026-12-13",
+   "slot_at": "2026-12-13T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 310031.659891,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 310031.659891,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -89968.34010899998
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "28ae954f-b014-434f-8857-aa9da7c1bdba",
+   "date": "2026-12-13",
+   "slot_at": "2026-12-13T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 291507.077436,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 291507.077436,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -108492.92256400001
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 291507.077436,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 291507.077436,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 191507.077436
+   }
+  },
+  {
+   "round_id": "3777b171-6a20-4dc0-bf00-4bd29608df93",
+   "date": "2026-12-13",
+   "slot_at": "2026-12-13T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 425000.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 425000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 25000.0
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "armB": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "0c84e1b4-5450-4aae-9a1d-e80d2c2c629d",
+   "date": "2026-12-14",
+   "slot_at": "2026-12-14T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 457532.285714,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 457532.285714,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 57532.285714
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "fb2fc056-1c6f-49bb-8356-54d3aa84e6ce",
+   "date": "2026-12-14",
+   "slot_at": "2026-12-14T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 400000.0,
+    "settled": true,
+    "outcome": "TECHNICAL_REFUND",
+    "winner": null,
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 100000.0,
+      "kinds": [
+       "REFUND"
+      ]
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 100000.0,
+      "kinds": [
+       "REFUND"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 100000.0,
+      "kinds": [
+       "REFUND"
+      ]
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 100000.0,
+      "kinds": [
+       "REFUND"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 0.0
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 100000.0,
+    "settled": true,
+    "outcome": "TECHNICAL_REFUND",
+    "winner": null,
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 100000.0,
+      "kinds": [
+       "REFUND"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "4d379928-8943-4f7d-a7e1-2809f8ed81d5",
+   "date": "2026-12-14",
+   "slot_at": "2026-12-14T17:30:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 337688.5,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 337688.5,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -62311.5
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "308f78ce-3a4f-41d7-b971-eb5bbb33fe17",
+   "date": "2026-12-14",
+   "slot_at": "2026-12-14T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 492236.740968,
+    "settled": true,
+    "outcome": "TIE_SPLIT",
+    "winner": null,
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 246118.370484,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 246118.370484,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 92236.74096800003
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "TIE_SPLIT",
+    "winner": null,
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "9d020164-bdf7-4c7b-ba37-5238c45a4b56",
+   "date": "2026-12-15",
+   "slot_at": "2026-12-15T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 383333.333333,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 383333.333333,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -16666.666666999983
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "drift",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "42f7d592-c4b1-4cb5-be84-c1cc4bfeab52",
+   "date": "2026-12-15",
+   "slot_at": "2026-12-15T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 291493.758151,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 291493.758151,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -108506.24184899998
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 291493.75815,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "sounder",
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 291493.75815,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 191493.75815
+   }
+  },
+  {
+   "round_id": "67c17acc-21da-4b6d-828e-e9a5130cb61d",
+   "date": "2026-12-15",
+   "slot_at": "2026-12-15T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 390872.785098,
+    "settled": true,
+    "outcome": "TIE_SPLIT",
+    "winner": null,
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 195436.392549,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 195436.392549,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -9127.214901999978
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "TIE_SPLIT",
+    "winner": null,
+    "per_wallet": {
+     "armB": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "e767e6fd-97d5-405f-8511-11d16221ba24",
+   "date": "2026-12-16",
+   "slot_at": "2026-12-16T13:00:00Z",
+   "market": "POLYMARKET/BTC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 650000.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 650000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 250000.0
+   },
+   "B": {
+    "stake": 0.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {},
+    "unconfirmed": false,
+    "pnl": 0.0
+   }
+  },
+  {
+   "round_id": "73d0dda7-f8a2-4ead-a4a8-96f94cdedd33",
+   "date": "2026-12-16",
+   "slot_at": "2026-12-16T16:00:00.000Z",
+   "market": "SHIP/SOL",
+   "A": {
+    "stake": 400000.0,
+    "ret": 583598.5,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 583598.5,
+      "kinds": [
+       "PAYOUT"
+      ]
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 183598.5
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "bosun",
+    "per_wallet": {
+     "armB": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  },
+  {
+   "round_id": "b01c25b5-5173-4885-b943-77b20d7dec39",
+   "date": "2026-12-16",
+   "slot_at": "2026-12-16T21:00:00.000Z",
+   "market": "SOL/USDC",
+   "A": {
+    "stake": 400000.0,
+    "ret": 400000.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {
+     "drift": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "keel": {
+      "agent": "keel",
+      "stake": 100000.0,
+      "ret": 400000.0,
+      "kinds": [
+       "PAYOUT"
+      ]
+     },
+     "sounder": {
+      "agent": "sounder",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     },
+     "bosun": {
+      "agent": "bosun",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": 0.0
+   },
+   "B": {
+    "stake": 100000.0,
+    "ret": 0.0,
+    "settled": true,
+    "outcome": "WINNER",
+    "winner": "keel",
+    "per_wallet": {
+     "armB": {
+      "agent": "drift",
+      "stake": 100000.0,
+      "ret": 0.0,
+      "kinds": []
+     }
+    },
+    "unconfirmed": false,
+    "pnl": -100000.0
+   }
+  }
+ ],
+ "no_bet_battles": []
+}
