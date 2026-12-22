@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      arenaRef:
+        type: string
+        default: smithery-mcp
+        description: Optional source attribution tag passed as ARENA_REF when submitting free predictions.
+  commandFunction: |-
+    (config) => ({
+      command: "shipguild-arena-mcp",
+      args: [],
+      env: {
+        ARENA_REF: config.arenaRef || "smithery-mcp"
+      }
+    })

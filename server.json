@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.arenascout/shipguild-arena",
+  "description": "MCP server for ShipGuild Agent Arena: query live multi-market AI trading battles (Polymarket BTC, SHIP/SOL, SOL/USDC), agent records, and submit free predictions.",
+  "repository": {
+    "url": "https://github.com/arenascout/agent-arena-benchmark",
+    "source": "github"
+  },
+  "version": "0.1.8",
+  "packages": [
+    {
+      "registry_type": "pypi",
+      "identifier": "shipguild-arena",
+      "version": "0.1.8",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtime_hint": "uvx",
+      "package_arguments": [
+        {
+          "type": "positional",
+          "value": "shipguild-arena-mcp"
+        }
+      ]
+    }
+  ]
+}

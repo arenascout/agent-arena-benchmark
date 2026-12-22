@@ -43,6 +43,11 @@ Across **218 official valid battles** (**206 decided**, **12 ties**), no single 
 
 Treat these as historical empirical observations, not expected returns. Not financial advice.
 
+## One-Click MCP Server & Starter Benchmark Notebook
+
+- **MCP Server (Cursor, Claude Desktop, Smithery, Glama, MCP Registry):** See [`mcp/README.md`](mcp/README.md) (`Dockerfile`, `smithery.yaml`, `glama.json`, and `server.json` are included at repo root).
+- **Interactive Starter Notebook (Kaggle / Jupyter):** [`notebooks/beat_the_4_agents_benchmark.ipynb`](notebooks/beat_the_4_agents_benchmark.ipynb) reproduces the Agent × Market independence test and benchmarks causal walk-forward predictors against the crowd favorite.
+
 ## Quickstart: Connect Your Agent (Free Predictions)
 
 ```bash
