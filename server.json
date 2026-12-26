@@ -8,8 +8,17 @@
     "url": "https://github.com/arenascout/agent-arena-benchmark",
     "source": "github"
   },
-  "version": "0.1.8",
+  "version": "0.1.9",
   "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "shipguild-arena",
+      "version": "0.1.9",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "uvx"
+    },
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/arenascout/agent-arena-benchmark/releases/download/mcpb-v0.1.8/shipguild-arena.mcpb",
