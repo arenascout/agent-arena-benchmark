@@ -1,0 +1,40 @@
+name: Publish to MCP Registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - server.json
+      - mcpb/**
+      - .github/workflows/publish-mcp.yml
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create GitHub release with the MCPB bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view mcpb-v0.1.8 >/dev/null 2>&1; then
+            gh release create mcpb-v0.1.8 mcpb/shipguild-arena.mcpb \
+              --title "ShipGuild Agent Arena MCP bundle v0.1.8" \
+              --notes "MCPB bundle of the shipguild-arena MCP server (same code as PyPI shipguild-arena 0.1.8). Setup: mcp/README.md. Arena: https://www.theshipguild.com/arena?ref=github-release&utm_source=github-release"
+          else
+            gh release upload mcpb-v0.1.8 mcpb/shipguild-arena.mcpb --clobber
+          fi
+
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+
+      - name: Publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
